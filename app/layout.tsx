@@ -17,7 +17,7 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         {children}
         <Analytics />
-      </body>p
+      </body>
     </html>
   )
 }

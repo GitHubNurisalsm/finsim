@@ -178,7 +178,6 @@ export function GameDashboard({ state, onNextTurn, onOpenBank, onViewStats, onRe
       currencyUSD: "USD ($)",
       currencyEUR: "EUR (€)",
       currencyKGS: "KGS (сом)",
-      totalValue: "Total Value",
       languageLabel: "Language",
       currencyLabel: "Currency",
       investNow: "Invest Now",
